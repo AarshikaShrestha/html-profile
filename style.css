@@ -1,0 +1,75 @@
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    background-color: #e9f7df;
+    font-family: Arial, sans-serif;
+}
+
+/* Header Section */
+header {
+    background-color: #9097f6;
+    padding: 15px;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    margin: 5px 0;
+}
+
+h2 {
+    color: #f1f1f1;
+    text-align: center;
+}
+
+/* Group Selectors */
+h2, h3 {
+    margin-bottom: 10px;
+}
+
+/* Section Box */
+.section-box {
+    border: 1px solid #4caf50;
+    padding: 15px;
+    margin: 15px;
+    background-color: #ffffff;
+}
+
+/* Paragraph Styling */
+p {
+    font-size: 16px;
+    margin: 5px 0;
+    color: #333;
+}
+
+/* ID Selector */
+#student-name {
+    color: #7576cd;
+    font-weight: bold;
+}
+
+/* Descendant Selectors */
+.course-list li {
+    color: #2c3e50;
+    margin-left: 20px;
+}
+
+.hobby-list li {
+    color: #6a1b9a;
+    margin-left: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #4caf50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
